@@ -1,0 +1,19 @@
+# Entorno virtual
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Scripts internos de generación
+generar_informe.py
+generar_pdf.py
+informe.docx
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Cache Kaggle
+.cache/
+
+# IDE
+.idea/
